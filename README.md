@@ -14,8 +14,5 @@ Aplicação web simples para controle de itens com operações CRUD (adicionar, 
 - Remover itens da lista
 - Suporte à tecla Enter para salvar
 
-## Deploy
-Acesse o projeto online: [SEU-LINK-AQUI]
-
 ## Autor
 Kaio Moraes Silva — IFMG Campus Ibirité
